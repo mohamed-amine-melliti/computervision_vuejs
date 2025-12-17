@@ -5,3 +5,6 @@ import './styles/main.css'
 
 const app = createApp(App)
 app.mount('#app')
+const splash = document.getElementById('splash')
+if (splash)
+  setTimeout(() => splash.remove(), 3500)
